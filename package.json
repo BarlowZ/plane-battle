@@ -1,0 +1,13 @@
+{
+  "name": "plane-battle",
+  "version": "1.0.0",
+  "description": "飞机大战 - Three.js Desktop Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --inspect"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}
